@@ -13,13 +13,15 @@ const Editor = () => {
 
     const [viewMode, setViewMode] = useState<ViewMode>(ViewMode.SPLIT)
 
+    const [currentFileContent, setCurrentFileContent] = useState<string>("")
+
     return (
         <main className="editorMain">
             {
-                (viewMode == ViewMode.RAW || viewMode == ViewMode.SPLIT) ? <RawEditor /> : null
+                (viewMode == ViewMode.RAW || viewMode == ViewMode.SPLIT) ? <RawEditor content={currentFileContent} contentSetter={setCurrentFileContent} /> : null
             }
             {
-                (viewMode == ViewMode.RESULT || viewMode == ViewMode.SPLIT) ? <ResultView /> : null
+                (viewMode == ViewMode.RESULT || viewMode == ViewMode.SPLIT) ? <ResultView content={currentFileContent} /> : null
             }
         </main>
     )

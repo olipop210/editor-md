@@ -1,0 +1,10 @@
+.resultView {
+    width: 100%;
+    height: 100%;
+}
+
+.resultView > div {
+    width: 90%;
+    height: 100%;
+    background-color: #161616;
+}
