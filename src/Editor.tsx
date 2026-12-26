@@ -1,22 +1,16 @@
-import { useState } from "react"
+import { useState, type Dispatch, type SetStateAction } from "react"
 import RawEditor from "./RawEditor"
 import ResultView from "./ResultView"
 import './editor.css'
+import { ViewMode } from "./App"
 
-enum ViewMode {
-    RAW,
-    RESULT,
-    SPLIT
-}
+const Editor = ({ currentFileContent, setCurrentFileContent, viewMode }: { currentFileContent: string, viewMode: ViewMode, setCurrentFileContent: Dispatch<SetStateAction<string>> }) => {
 
-const Editor = () => {
 
-    const [viewMode, setViewMode] = useState<ViewMode>(ViewMode.SPLIT)
-
-    const [currentFileContent, setCurrentFileContent] = useState<string>("")
 
     return (
         <main className="editorMain">
+
             {
                 (viewMode == ViewMode.RAW || viewMode == ViewMode.SPLIT) ? <RawEditor content={currentFileContent} contentSetter={setCurrentFileContent} /> : null
             }
