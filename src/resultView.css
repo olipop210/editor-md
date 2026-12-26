@@ -34,6 +34,7 @@
 }
 
 .resultViewBody {
+    background-color: #161616;
     text-align: left;
     width: 100%;
     height: 100%;
@@ -47,6 +48,8 @@
 .resultViewBody strong,
 .resultViewBody em {
     font-family: 'Geist';
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
 .resultViewBody em {
