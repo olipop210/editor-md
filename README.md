@@ -1,4 +1,34 @@
-# React + TypeScript + Vite
+# Editor.md
+
+### A simple markdown editor app, built using **Vite** and **Tauri**
+
+## Development
+
+Install dependencies
+
+```sh
+    $ pnpm install
+```
+
+Run dev (app)
+
+```sh
+    $ pnpm tauri dev
+```
+
+Run dev (web)
+
+```sh
+    $ pnpm dev
+```
+
+## Building
+
+```sh
+    $ pnpm tauri build #builds app
+```
+
+<!-- # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
@@ -73,4 +103,4 @@ export default defineConfig([
         },
     },
 ])
-```
+``` -->
