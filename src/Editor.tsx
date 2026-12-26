@@ -1,4 +1,4 @@
-import { useEffect, useState, type Dispatch, type SetStateAction } from "react"
+import { useEffect, type Dispatch, type SetStateAction } from "react"
 import RawEditor from "./RawEditor"
 import ResultView from "./ResultView"
 import './editor.css'

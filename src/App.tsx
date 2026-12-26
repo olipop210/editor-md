@@ -1,15 +1,23 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import './App.css'
 import Editor from './Editor'
 import Header from './Header'
 import Tooltip from './Tooltip'
 import { TooltipProvider } from './components/ui/tooltip'
 
-export enum ViewMode {
-  RAW,
-  RESULT,
-  SPLIT
+// eslint-disable-next-line react-refresh/only-export-components
+// export enum ViewMode {
+//   RAW,
+//   RESULT,
+//   SPLIT
+// }
+
+// eslint-disable-next-line react-refresh/only-export-components
+export const ViewMode = {
+  RAW: 1, RESULT: 2, SPLIT: 3
 }
+
+export type ViewMode = typeof ViewMode[keyof typeof ViewMode]
 
 export type file = {
   name: string,

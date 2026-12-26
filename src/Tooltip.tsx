@@ -1,5 +1,6 @@
-import { useEffect, useState, type Dispatch, type SetStateAction } from "react"
+import { useEffect, type Dispatch, type SetStateAction } from "react"
 import { ViewMode, type file } from "./App"
+//import type {ViewMode as ViewModeType} from './App'
 import left from './assets/splits/inset.filled.leadinghalf.rectangle.png'
 import right from './assets/splits/inset.filled.righthalf.rectangle.png'
 import both from './assets/splits/inset.filled.rectangle.png'
@@ -15,6 +16,8 @@ const Tooltip = ({ viewMode, setViewMode, filesList, setCurrentFileContent, setF
     useEffect(() => {
         setCurrentFileContent(filesList[0].content)
     }, [])
+
+    console.log(currentFileIndex)
 
     const handleNewFile = () => {
         setFilesList([...filesList, { name: "New file " + (filesList.length + 1), content: "" }])
